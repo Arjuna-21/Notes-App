@@ -92,3 +92,13 @@ body{
   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
   font-weight: 600;
 }
+.category-select{
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid gray;
+}
+.category-text{
+  font-size: 15px;
+  font-weight: bold;
+  margin-top: 10px;
+}
